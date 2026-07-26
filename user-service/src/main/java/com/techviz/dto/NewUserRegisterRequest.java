@@ -1,4 +1,4 @@
-package com.techviz.model;
+package com.techviz.dto;
 
 import lombok.Data;
 import jakarta.validation.constraints.*;
