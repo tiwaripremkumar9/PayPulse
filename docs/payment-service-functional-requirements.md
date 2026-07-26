@@ -1,10 +1,10 @@
-# PayForge — Payment Service
+# PayPulse — Payment Service
 ## Functional Requirements
 
 ---
 
 ### Goal
-Be the core transaction engine of PayForge — reliably move money from one wallet to another, coordinate with other services, handle failures gracefully, and ensure every rupee is accounted for.
+Be the core transaction engine of PayPulse — reliably move money from one wallet to another, coordinate with other services, handle failures gracefully, and ensure every rupee is accounted for.
 
 ---
 
@@ -258,4 +258,4 @@ Payment Service
 ---
 
 *Document version: 1.0*
-*Project: PayForge — Distributed Real-Time Payment Processing Platform*
+*Project: PayPulse — Distributed Real-Time Payment Processing Platform*

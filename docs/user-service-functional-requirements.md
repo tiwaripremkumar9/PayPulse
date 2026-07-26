@@ -1,4 +1,4 @@
-# PayForge — User Service
+# PayPulse — User Service
 ## Functional Requirements
 
 ---
@@ -49,7 +49,7 @@ Manage everything about a user's identity, access, and account lifecycle — fro
 
 ### FR-4: JWT Token Management
 
-- Every API request to any PayForge service must carry the Access Token in the header
+- Every API request to any PayPulse service must carry the Access Token in the header
 - User Service is the **single source of truth** for token validation
 - Access Token contains:
   - `userId`
@@ -136,7 +136,7 @@ Manage everything about a user's identity, access, and account lifecycle — fro
   - `ROLE_ADMIN` — internal admin, can view all users, suspend accounts
   - `ROLE_SUPPORT` — support agent, can view user details but not transact on their behalf
 - Roles are embedded in the JWT token
-- All PayForge services trust the roles in the token — no need to call User Service on every request
+- All PayPulse services trust the roles in the token — no need to call User Service on every request
 
 ---
 
@@ -196,4 +196,4 @@ PENDING_VERIFICATION
 ---
 
 *Document version: 1.0*
-*Project: PayForge — Distributed Real-Time Payment Processing Platform*
+*Project: PayPulse — Distributed Real-Time Payment Processing Platform*

@@ -1,4 +1,4 @@
-# PayForge — Fraud Detection Service
+# PayPulse — Fraud Detection Service
 ## Functional Requirements
 
 ---
@@ -128,4 +128,4 @@ Protect the user's money without getting in the way of legitimate payments.
 ---
 
 *Document version: 1.0*
-*Project: PayForge — Distributed Real-Time Payment Processing Platform*
+*Project: PayPulse — Distributed Real-Time Payment Processing Platform*
