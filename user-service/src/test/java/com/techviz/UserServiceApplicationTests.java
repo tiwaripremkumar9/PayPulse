@@ -1,4 +1,4 @@
-package com.techviz.user_service;
+package com.techviz;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
