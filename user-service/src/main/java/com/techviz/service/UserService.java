@@ -19,6 +19,7 @@ public class UserService {
 
     private final UserRepository userRepository;
     private final PasswordEncoder passwordEncoder;
+    private final OtpService otpService;
 
     public NewUserRegisteredResponse register(NewUserRegisterRequest request) {
         if (userRepository.existsByEmail(request.getEmail())) {
@@ -36,6 +37,7 @@ public class UserService {
                 .build();
 
         User savedUser = userRepository.save(user);
+        otpService.generateAndSendOtp(savedUser);
 
         return UserMapper.toNewUserRegisteredResponse(savedUser);
     }
